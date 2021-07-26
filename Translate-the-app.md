@@ -14,7 +14,7 @@ You can clone the project or take the strings directly from [Here](https://githu
 To translate the file, there are some rules to follow to avoid causing errors in the app:
 - the "\n" character is a newline, so leave it as it is, in the same position and untouched
 - the strings marked as `translatable = "false"` are not translatable, so you can safely delete them from your translation
-- if you use an apostrophe, write "\'". The backslash is needed to avoid errors and correctly escape the character
+- if you use an apostrophe, write "\\'". The backslash is needed to avoid errors and correctly escape the character
 - maintain the same punctuation style and words. This is important to avoid inconsistencies across different languages
 - if you see something like `%d` or `%1$s`, they are special character which will contain a variable when the app runs. So, for example, "%d day left" when the app is launched is "12 days left"
 - the `<plurals>` tag is a special string type used when a string has different forms depending on a quantity. Depending on your language, you can specify different quantities, but make sure to always specify "one" and "other" if possible. A normal string cannot become a plural string and vice-versa, of course. For more info, refer to the [docs](https://developer.android.com/guide/topics/resources/string-resource#Plurals)
