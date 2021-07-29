@@ -5,7 +5,7 @@ This is a quick guide to translate Birday and help the app grow! If you contribu
 First thing first, thanks. I really appreciate your intention, and it doesn't matter if you won't finish the translation or it will take some time, i'm still happy you like Birday and want to help it grow!
 
 ### 1 - Check if the translation is missing
-First thing first, check the translation table in the [README](https://github.com/m-i-n-a-r/birday#readme), to make sure that your language isn't supported yet. Also, check for the status of each translation: when the status is "needs update" this means that some strings are missing and are still in english.
+Before starting, check the translation table in the [README](https://github.com/m-i-n-a-r/birday#readme), to make sure that your language isn't supported yet. Also, check for the status of each translation: when the status is "needs update" this means that some strings are missing and are still in english.
 
 ### 2 - Prepare the files
 You can clone the project or take the strings directly from [Here](https://github.com/m-i-n-a-r/birday/blob/master/app/src/main/res/values/strings.xml). Once done, make sure to create the correct folder inside the project. It should be named `values-[language code]`. If you only downloaded the file, i'll take care of this for you when you submit it.
