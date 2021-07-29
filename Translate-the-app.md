@@ -20,4 +20,4 @@ To translate the file, there are some rules to follow to avoid causing errors in
 - the `<plurals>` tag is a special string type used when a string has different forms depending on a quantity. Depending on your language, you can specify different quantities, but make sure to always specify "one" and "other" if possible. A normal string cannot become a plural string and vice-versa, of course. For more info, refer to the [docs](https://developer.android.com/guide/topics/resources/string-resource#Plurals)
 
 ### 4 - Submit the translation
-To submit your translation, simply send me an email to minar.tastic@gmail.com or open a pull request. I'll double check if everything is ok and i'll merge it in to the project!
+To submit your translation, simply send me an email to minar.tastic@gmail.com or open a pull request (more details [here](https://opensource.com/article/19/7/create-pull-request-github)). I'll double check if everything is ok and i'll merge it in to the project!
