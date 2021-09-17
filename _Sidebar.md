@@ -1,0 +1,1 @@
+If you want to request a new section, please open an issue. I'll gladly accept any suggetion, especially if it can help other users to contribute in the project or to use the app 😄 
