@@ -9,7 +9,7 @@ Yep, you're compiling Birday, but this doesn't mean that your copy is now your a
 The easiest step for sure. If you use **git**, just open a git bash in your workspace folder and type `git clone https://github.com/m-i-n-a-r/birday`, git will download the project in a folder. Otherwise, just click on `Code > Download zip` in the [main page](https://github.com/m-i-n-a-r/birday) of the project. Move the zip wherever you want and extract it.
 
 ### 2 - Use Android Studio to open the project
-Well, literaly what you read in the title. Launch (or download and install) [Android Studio](https://developer.android.com/studio), then click on `File > Open` and find the project folder, then select it. Android Studio will scan the project and build the indexes, so be patient. When the project is completely loaded, you're ready to prepare the compile process.
+Well, literaly what you read in the title. Launch (or download and install) [Android Studio](https://developer.android.com/studio), then click on `File > Open` (or "Open" if you are in the launch screen) and find the project folder, then select it. Android Studio will scan the project and build the indexes, so be patient. When the project is completely loaded, you're ready to prepare the compile process.
 
 ### 3 - Prepare to compile
 Before compiling the app, you need to download the dependencies and the SDK Tools, if you haven't already: make sure to have the latest SDK Tools installed by clicking on the SDK manager icon in the upper right corner, and check under SKD platforms if you have Android R and Android S installed. In the "SDK Tools" tab, the "Android SKD Build-Tools" should be installed too. Wait until the sync is complete and proceed!
