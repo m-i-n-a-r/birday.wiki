@@ -1,0 +1,1 @@
+**Birday is available under [license](https://github.com/m-i-n-a-r/birday/blob/master/LICENSE.md) and was originally created by [m-i-n-a-r](https://github.com/m-i-n-a-r) in may 2020**
