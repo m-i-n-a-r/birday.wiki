@@ -10,6 +10,8 @@ Before starting, check the translation table in the [README](https://github.com/
 ### 2 - Prepare the files
 You can clone the project or take the strings directly from [Here](https://github.com/m-i-n-a-r/birday/blob/master/app/src/main/res/values/strings.xml). Once done, make sure to create the correct folder inside the project. It should be named `values-[language code]`. If you only downloaded the file, i'll take care of this for you when you submit it.
 
+When you're ready to translate, if you downloaded the project, you can run the script in this [folder](https://github.com/m-i-n-a-r/birday/tree/master/scripts) (without moving it to another folder) to check which strings are missing in each language. This will help you in translating everything correctly. Thanks to @Paiusco for creating it.
+
 ### 3 - Translate the file
 To translate the file, there are some rules to follow to avoid causing errors in the app:
 - the "\n" character is a newline, so leave it as it is, in the same position and untouched
