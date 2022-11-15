@@ -1,8 +1,9 @@
 # Translate Birday in your language
-This is a quick guide to translate Birday and help the app grow! If you contribute in translating the app, you will be quoted both in Play Store and in the app description, and you will contribute to this open source, free and ad-free project!
+**DISCLAIMER** i created a Crowdin project to help translators, check it out at https://crowdin.com/project/birday
+This is a quick guide to translate Birday manually and help the app grow! If you contribute in translating the app, you will be quoted both in Play Store and in the app description, and you will contribute to this open source, free and ad-free project!
 
 ### 0 - Thanks, really appreciated!
-First thing first, thanks. I really appreciate your intention, and it doesn't matter if you won't finish the translation or it will take some time, i'm still happy you like Birday and want to help it grow!
+First thing first, thanks. I really appreciate your intention, and it doesn't matter if you won't finish the translation or it will take some time, i'm still happy you like Birday and want to help it grow! You can also translate the app using Crowdin, as i wrote above. That's surely the easiest way.
 
 ### 1 - Check if the translation is missing
 Before starting, check the translation table in the [README](https://github.com/m-i-n-a-r/birday#readme), to make sure that your language isn't supported yet. Also, check for the status of each translation: when the status is "needs update" this means that some strings are missing and are still in english.
