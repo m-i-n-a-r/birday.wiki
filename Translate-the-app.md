@@ -1,5 +1,6 @@
 # Translate Birday in your language
-**DISCLAIMER** i created a Crowdin project to help translators, check it out at https://crowdin.com/project/birday
+**DISCLAIMER:** i created a Crowdin project to help translators, check it out at https://crowdin.com/project/birday 
+
 This is a quick guide to translate Birday manually and help the app grow! If you contribute in translating the app, you will be quoted both in Play Store and in the app description, and you will contribute to this open source, free and ad-free project!
 
 ### 0 - Thanks, really appreciated!
