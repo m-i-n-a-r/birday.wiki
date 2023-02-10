@@ -55,6 +55,7 @@ As you can see, the order is important (Birday will try to import your CSV even 
 - DEATH_ANNIVERSARY
 - NAME_DAY
 - OTHER
+
 If the type is **unspecified** or **invalid**, Birday will import it as a birthday.
 
 ### 3 - Additional ideas!
